@@ -1,0 +1,10 @@
+check,observation,interpretation,report_reference
+DHCP audit,Event 56 authorization failure,Service stopped issuing leases,Figure 13
+Directory lookup,Domain discovery and SRV resolution succeeded,Directory was discoverable,Figure 14
+DHCP authorization,No authorized server returned,Authorization missing before repair,Figure 14
+Client lease,One-day lease obtained,DHCP working after repair,Figure 4
+DNS,Internal name resolved,Test record resolved,Figure 5
+Remote access,Expected domain identity returned,Remote session authenticated,Figure 6
+FTPS,File uploaded and contents verified,Upload confirmed,Figures 8 and 9
+Domain policy,14-character minimum and five-attempt threshold,Policy values recorded,Figure 10
+Performance monitoring,CPU and disk counters logged,Performance data file created,Figures 11 and 12
