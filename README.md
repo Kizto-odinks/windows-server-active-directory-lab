@@ -4,7 +4,7 @@
 
 A Windows 11 client could not obtain an IP address even though the DHCP service was running and the scope had **101 addresses available**. I traced the failure to missing DHCP authorization in Active Directory, corrected it and verified a 24-hour client lease.
 
-[Read the troubleshooting record](evidence.md) · [Inspect the validation results](validation.csv)
+[See the screenshots](evidence.md#screenshots) · [Read the troubleshooting record](evidence.md) · [Inspect the validation results](validation.csv)
 
 ## Lab environment
 
@@ -30,6 +30,8 @@ flowchart LR
 2. **Checked the service.** The scope was active, addresses were available and the service was listening on UDP 67. Client renewal still failed.
 3. **Checked authorization.** Audit event 56 showed an authorization failure. Domain discovery and the directory’s DNS service record worked, but `Get-DhcpServerInDC` returned no authorized server.
 4. **Applied the fix and retested.** I authorized the DHCP server in Active Directory and restarted the service. The client acquired a lease and resolved the internal DNS record.
+
+![Windows client lease timestamps and issuing DHCP server after authorization](screenshots/04-lease.png)
 
 ## Additional checks
 
